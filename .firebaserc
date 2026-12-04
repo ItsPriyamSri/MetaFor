@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "metafor-101"
+  },
+  "targets": {
+    "metafor-101": {
+      "hosting": {
+        "app": [
+          "metafor-aviniya"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "emulators",
+      "runtimeExecutable": "firebase",
+      "runtimeArgs": ["emulators:start", "--only", "auth,firestore,functions", "--project", "metafor-101"],
+      "port": 4000
+    },
+    {
+      "name": "web-emulated",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "web", "run", "dev:emu"],
+      "port": 5173
+    }
+  ]
+}

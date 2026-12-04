@@ -1,0 +1,36 @@
+# Secrets
+.env
+.env.*
+*.pem
+service-account*.json
+.runtimeconfig.json
+
+# Firebase
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Node / functions
+node_modules/
+functions/lib/
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local secrets for Firebase emulator (real key lives in Secret Manager)
+.secret.local
+**/.secret.local
+*.secret
+
+# Build output
+dist/

@@ -1,0 +1,334 @@
+{
+  "app": {
+    "name": "Metafor",
+    "tagline": "Learn through analogies, explain it back, never forget."
+  },
+  "language": {
+    "label": "Language"
+  },
+  "home": {
+    "title": "Welcome to Metafor",
+    "body": "We're building your learning space. Lessons, tests and your mind map arrive here phase by phase.",
+    "comingSoon": "Coming soon",
+    "hello": "Hi {{name}}!",
+    "newTopic": "Start a new topic",
+    "continue": "Your quests",
+    "noSessions": "No topics yet. Start your first one!",
+    "status": {
+      "rating": "Ready to start",
+      "learning": "In progress",
+      "complete": "Completed"
+    },
+    "progress": "{{done}} of {{total}} concepts"
+  },
+  "feedback": {
+    "button": "Feedback",
+    "title": "How was this?",
+    "placeholder": "Anything else? (optional)",
+    "thanks": "Thanks — noted.",
+    "simpler": "Got it. The next lesson will be a bit simpler.",
+    "harder": "Got it. The next lesson will go a bit deeper.",
+    "ratings": {
+      "tooSimple": "Too simple",
+      "aboutRight": "About right",
+      "tooComplex": "Too complex",
+      "analogyUnhelpful": "Analogy didn't help",
+      "factuallyWrong": "Something is wrong"
+    }
+  },
+  "health": {
+    "button": "Check server",
+    "ok": "Server is healthy ({{latency}} ms)",
+    "checking": "Checking…"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "generic": "Something went wrong. Please try again.",
+    "retry": "Try again",
+    "rateLimited_one": "You're going a bit fast — try again in {{count}} second.",
+    "rateLimited_other": "You're going a bit fast — try again in {{count}} seconds.",
+    "offline": "You seem to be offline.",
+    "unauthenticated": "Please sign in to continue.",
+    "contentRejected": "We couldn't produce a lesson that passed our fact-check. Please try again.",
+    "gradePending": "We couldn't confirm your grade. Please submit again.",
+    "invalidInput": "Please check what you entered.",
+    "stillProcessing": "Still working on it…",
+    "lessonExpired": "Your lesson expired. Please start it again.",
+    "sessionNotFound": "We couldn't find that topic.",
+    "wrongStep": "This step isn't available right now. Reload to continue where you left off.",
+    "profileMissing": "Please finish setting up your profile.",
+    "consentRequired": "Please accept the privacy terms to continue.",
+    "parentOnly": "Only a parent account can do this.",
+    "linkInvalid": "This QR link is invalid, used or expired. Ask for a new one.",
+    "linkSelf": "You can't approve your own account.",
+    "studentOnly": "Only a student account can do this.",
+    "hintUnavailable": "The wizard couldn't find a safe hint. Try your best!",
+    "sessionExpired": "Your session ended. Please sign in again.",
+    "reauthRequired": "For your safety, please sign in again to continue."
+  },
+  "loading": {
+    "default": "Loading…"
+  },
+  "learn": {
+    "setupTitle": "What do you want to learn?",
+    "topic": "Topic",
+    "topicPlaceholder": "e.g. Photosynthesis",
+    "interest": "Your interest (for the analogy)",
+    "interestPlaceholder": "e.g. cricket, anime, cooking",
+    "style": "Analogy style",
+    "styles": {
+      "playByPlay": "Sports play-by-play",
+      "story": "Story",
+      "characterComparison": "Character comparison",
+      "everyday": "Everyday life"
+    },
+    "age": "Your age",
+    "start": "Start lesson",
+    "writing": "Writing your lesson… checking facts…",
+    "grading": "Checking your explanation…",
+    "progress": "Card {{n}} of {{total}}",
+    "difficulty": "Difficulty {{d}}/100",
+    "verified": "Verified",
+    "verifiedWhy": "Checked by a second AI: accuracy {{accuracy}}, relevance {{relevance}}",
+    "cards": {
+      "analogy": "The analogy",
+      "explanation": "What it actually is",
+      "limits": "Where the analogy stops working",
+      "example": "Worked example",
+      "flashcards": "Flashcards"
+    },
+    "back": "Back",
+    "next": "Next",
+    "takeTest": "Take the test",
+    "testLabel": "Explain it back · attempt {{attempt}}",
+    "answerPlaceholder": "Explain it in your own words, like you're teaching a friend…",
+    "submit": "Submit",
+    "passTitle": "You've got it!",
+    "failTitle": "Almost there",
+    "weakAreas": "Let's fix these",
+    "reteach": "Review the weak part",
+    "nextTopic": "Learn something new",
+    "mcqTitle": "Quick check",
+    "breakdown": "Explain-back {{explain}} · MCQ {{mcq}} · pass mark {{pass}}",
+    "misconception": "This choice suggests: {{m}}",
+    "readAloud": "Read aloud",
+    "useMic": "Speak your answer",
+    "stopMic": "Stop",
+    "micHint": "You can edit the text before submitting."
+  },
+  "nav": {
+    "learn": "Learn",
+    "mindmap": "Mind map",
+    "dashboard": "Progress",
+    "home": "Home",
+    "label": "Main",
+    "back": "Back"
+  },
+  "mindmap": {
+    "title": "Your mind map",
+    "empty": "Finish a lesson test and your concepts will appear here.",
+    "startLearning": "Start learning",
+    "due_one": "{{count}} concept is due for revision",
+    "due_other": "{{count}} concepts are due for revision",
+    "fresh": "Revised {{days}} days ago",
+    "why": "Blinking: last revised {{days}} days ago (we remind after {{due}} days). Tap to revise.",
+    "worldTitle": "Your world map",
+    "goal": "Goal: {{goal}}",
+    "conquered": "{{pct}}% conquered",
+    "legend": "Flag = conquered · villain = weak link · blinking = villain is back (revise!)",
+    "held": "Held · {{score}}",
+    "weakHeld": "Villain holds it",
+    "returning_one": "Back after {{days}} day",
+    "returning_other": "Back after {{days}} days"
+  },
+  "dashboard": {
+    "title": "Your progress",
+    "concepts": "Concepts",
+    "mastered": "Mastered",
+    "avgScore": "Average score",
+    "attempts": "Attempts",
+    "due": "Due to revise",
+    "weak": "Needs work"
+  },
+  "account": {
+    "signIn": "Sign in with Google",
+    "signOut": "Sign out",
+    "notEnabled": "Sign-in isn't switched on yet. You can keep learning; progress stays on this device.",
+    "cancelled": "Sign-in was cancelled.",
+    "why": "Sign in so your profile, progress and mind map are saved to your account.",
+    "popupBlocked": "The sign-in popup was blocked. Allow popups and try again.",
+    "failed": "Sign-in failed. Please try again.",
+    "unauthorizedDomain": "Sign-in isn't allowed from this address yet. Please try again in a minute.",
+    "menu": "Account menu",
+    "switchRole": "Switch role (student / parent)"
+  },
+  "consent": {
+    "title": "Before we start",
+    "notice": "Metafor stores your age group, topics, answers and scores to personalise lessons. Lessons and grading are created by Google Gemini; voice uses your browser. No ads, no selling data. You can withdraw and delete your data anytime.",
+    "birthYear": "Year of birth",
+    "core": "Required: learning data (profile, answers, scores, mind map).",
+    "purposes": {
+      "voice": "Voice: let me speak my answers",
+      "aggregates": "Help improve Metafor with anonymous totals",
+      "reminders": "Remind me when topics need revision"
+    },
+    "agree": "I agree",
+    "decline": "Not now",
+    "guardian": "You're under 18, so a parent or guardian needs to agree. Guardian consent is coming soon — you can keep learning without signing in."
+  },
+  "profile": {
+    "title": "Set up your player",
+    "name": "Your name",
+    "goal": "Your goal",
+    "goals": {
+      "exam": "Exam prep",
+      "school": "School",
+      "curiosity": "Curiosity",
+      "career": "Career"
+    },
+    "interests": "Pick up to 3 interests (for analogies)",
+    "interestNames": {
+      "cricket": "Cricket",
+      "football": "Football",
+      "anime": "Anime",
+      "movies": "Movies",
+      "cooking": "Cooking",
+      "gaming": "Gaming",
+      "music": "Music",
+      "nature": "Nature"
+    },
+    "customInterest": "Add your own, e.g. One Piece",
+    "add": "Add",
+    "style": "Analogy style",
+    "save": "Let's go!"
+  },
+  "topic": {
+    "planning": "Checking your topic and building your plan…",
+    "scope": "Scope",
+    "scopes": {
+      "single": "Single topic",
+      "whole": "Whole chapter"
+    },
+    "build": "Build my plan"
+  },
+  "session": {
+    "progress": "Concept {{n}} of {{total}}",
+    "planIntro": "Your path for this topic. Prerequisites come first.",
+    "looksGood": "Looks good!",
+    "rateTitle": "How well do you know these?",
+    "ratingLabels": {
+      "1": "New to me",
+      "2": "Heard of it",
+      "3": "Somewhat",
+      "4": "Pretty good",
+      "5": "I know this well"
+    },
+    "weaknesses": "Anything you always mix up? (optional)",
+    "weaknessesHint": "e.g. I confuse action and reaction",
+    "startLesson": "Start lesson 1",
+    "reteach": "Reteach",
+    "lesson": "Lesson",
+    "test": "Test",
+    "tapToFlip": "Tap to flip",
+    "question": "Question {{n}} of {{total}}",
+    "stars_one": "{{count}} star",
+    "stars_other": "{{count}} stars",
+    "yourWords": "Your words: “{{q}}”",
+    "prereq": "The gap goes back to: {{p}}. We'll cover it first.",
+    "routes": {
+      "nextConcept": "Next concept",
+      "topicComplete": "Finish topic",
+      "reteach": "Review the weak part",
+      "continueFlagged": "Continue (marked to revisit)"
+    },
+    "completeTitle": "Topic complete!",
+    "conceptStats": "Mastery {{mastery}} · attempts {{attempts}}",
+    "flagged": "Revisit",
+    "askWizard": "Ask the wizard for a hint"
+  },
+  "game": {
+    "welcome": "Welcome, hero! I'm your wizard. Sign in and our quest begins.",
+    "consent": "Before the journey, a promise: your data stays safe with us.",
+    "profile": "Tell me about yourself, so I can pick the right spells (analogies)!",
+    "home": "Ready for a new quest, {{name}}?",
+    "homeDue_one": "{{count}} old foe is back! Revise it on the mind map.",
+    "homeDue_other": "{{count}} old foes are back! Revise them on the mind map.",
+    "topic": "Name a topic, and I'll draw your map.",
+    "topicRejected": "Hmm, that path is blocked. Try one of these!",
+    "writing": "I'm brewing your lesson and checking every fact…",
+    "thinking": "One moment, hero…",
+    "oops": "A spell misfired! Try again.",
+    "plan_one": "Your map has {{count}} level. Let's go!",
+    "plan_other": "Your map has {{count}} levels. Let's go!",
+    "rating": "Be honest: how strong are you on each level?",
+    "lesson": "Listen closely: {{title}}.",
+    "reteach": "These weak links are still lurking. Let me explain again!",
+    "battleExplain": "Teach it back to me in your own words!",
+    "battleMcq": "Answer right to knock the challengers down!",
+    "victory": "Victory! The challengers are defeated.",
+    "defeat": "Your weak links fought back! I'll reteach the weak part.",
+    "flagged": "Tough foes! We'll mark them and come back later.",
+    "complete": "Quest complete! Every level cleared.",
+    "role": "Are you the hero or the hero's guardian?",
+    "guardian": "A guardian's blessing is needed before the quest!",
+    "parentLink": "Welcome, guardian! Approve your young hero.",
+    "parentHome": "Here's how your heroes are doing.",
+    "parentalControl": "Share this with your guardian.",
+    "preferences": "Change your spells anytime.",
+    "hintThinking": "Hmm, let me think of a hint…",
+    "mapEmpty": "Your world is unexplored. Start a quest!",
+    "mapConquered": "You've conquered {{pct}}% of your world!"
+  },
+  "splash": {
+    "loading": "Loading your adventure…"
+  },
+  "role": {
+    "title": "Who's playing?",
+    "student": "I'm a student",
+    "studentHint": "Learn topics as quests with the wizard",
+    "parent": "I'm a parent",
+    "parentHint": "Approve your child and follow their progress",
+    "last": "Last time you chose: {{role}}"
+  },
+  "menu": {
+    "label": "Main menu",
+    "newTopic": "NEW TOPIC",
+    "mindMap": "MIND MAP",
+    "preferences": "PREFERENCES",
+    "parental": "PARENTAL CONTROL"
+  },
+  "parent": {
+    "qrAlt": "QR code for your parent to scan",
+    "expires": "Valid until {{date}}",
+    "pendingTitle": "Ask a parent to unlock",
+    "pendingBody": "You're under 18, so a parent or guardian needs to approve. Ask them to scan this QR code with their phone and sign in as a parent.",
+    "pendingWaiting": "This screen opens automatically once they approve.",
+    "linkTitle": "Approve your child",
+    "linkNotice": "Your child's learning data (profile, answers, scores, mind map) will be used to personalise lessons. You'll see their progress and activity. No ads, no selling data; you can withdraw anytime.",
+    "approve": "I'm the parent — approve",
+    "linkedTitle": "All set!",
+    "linkedBody": "Your child can start learning now. Their progress appears on your dashboard.",
+    "openDashboard": "Open my dashboard",
+    "studentCannotLink": "This link must be opened with a parent's account. Sign out and sign in as the parent.",
+    "dashboardTitle": "Your children",
+    "noChildren": "No child linked yet. Ask your child to open Parental Control and show you the QR code.",
+    "child": "Your child",
+    "goal": "Goal: {{goal}}",
+    "quests": "Quests",
+    "activity": "Activity log",
+    "noActivity": "No tests taken yet.",
+    "passed": "passed",
+    "notYet": "not yet",
+    "hints_one": "{{count}} wizard hint",
+    "hints_other": "{{count}} wizard hints",
+    "weak": "Weak links: {{list}}",
+    "statusLinked": "A parent is linked and can follow your progress.",
+    "statusNotLinked": "No parent linked yet.",
+    "shareBody": "Show this QR to a parent. They scan it, sign in as a parent, and can then follow your quests.",
+    "whatParentsSee": "Parents see: topics, scores, weak links, wizard hints used and dates. They can't change your answers."
+  },
+  "team": {
+    "createdBy": "Created by Team {{team}}",
+    "createdByShort": "Created by"
+  }
+}

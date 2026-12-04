@@ -1,0 +1,334 @@
+{
+  "app": {
+    "name": "Metafor",
+    "tagline": "Analogy se samjho, khud samjhao, aur kabhi mat bhoolo."
+  },
+  "language": {
+    "label": "Bhasha"
+  },
+  "home": {
+    "title": "Metafor mein aapka swagat hai",
+    "body": "Hum aapka learning space bana rahe hain. Lessons, tests aur aapka mind map phase-by-phase yahan aayenge.",
+    "comingSoon": "Jald aa raha hai",
+    "hello": "Hi {{name}}!",
+    "newTopic": "Naya topic shuru karo",
+    "continue": "Aapke quests",
+    "noSessions": "Abhi koi topic nahi. Pehla shuru karo!",
+    "status": {
+      "rating": "Start ke liye ready",
+      "learning": "Chal raha hai",
+      "complete": "Complete"
+    },
+    "progress": "{{total}} mein se {{done}} concepts"
+  },
+  "feedback": {
+    "button": "Feedback",
+    "title": "Kaisa laga?",
+    "placeholder": "Aur kuch? (optional)",
+    "thanks": "Thanks — note kar liya.",
+    "simpler": "Samajh gaye. Agla lesson thoda aasaan hoga.",
+    "harder": "Samajh gaye. Agla lesson thoda deep jayega.",
+    "ratings": {
+      "tooSimple": "Bahut aasaan",
+      "aboutRight": "Theek tha",
+      "tooComplex": "Bahut mushkil",
+      "analogyUnhelpful": "Analogy se help nahi mili",
+      "factuallyWrong": "Kuch galat hai"
+    }
+  },
+  "health": {
+    "button": "Server check karo",
+    "ok": "Server theek hai ({{latency}} ms)",
+    "checking": "Check ho raha hai…"
+  },
+  "errors": {
+    "title": "Kuch gadbad ho gayi",
+    "generic": "Kuch gadbad ho gayi. Please dobara try karo.",
+    "retry": "Dobara try karo",
+    "rateLimited_one": "Thoda dheere — {{count}} second baad dobara try karo.",
+    "rateLimited_other": "Thoda dheere — {{count}} seconds baad dobara try karo.",
+    "offline": "Lagta hai aap offline ho.",
+    "unauthenticated": "Aage badhne ke liye sign in karo.",
+    "contentRejected": "Hum aisa lesson nahi bana paaye jo fact-check pass kare. Please dobara try karo.",
+    "gradePending": "Aapka grade confirm nahi ho paaya. Please dobara submit karo.",
+    "invalidInput": "Please apni details check karo.",
+    "stillProcessing": "Abhi kaam chal raha hai…",
+    "lessonExpired": "Aapka lesson expire ho gaya. Please dobara shuru karo.",
+    "sessionNotFound": "Yeh topic nahi mila.",
+    "wrongStep": "Yeh step abhi available nahi hai. Jahan chhoda tha wahan se continue karne ke liye reload karo.",
+    "profileMissing": "Please apni profile complete karo.",
+    "consentRequired": "Aage badhne ke liye privacy terms accept karo.",
+    "parentOnly": "Yeh sirf parent account kar sakta hai.",
+    "linkInvalid": "Yeh QR link invalid, used ya expired hai. Naya maango.",
+    "linkSelf": "Aap apne hi account ko approve nahi kar sakte.",
+    "studentOnly": "Yeh sirf student account kar sakta hai.",
+    "hintUnavailable": "Wizard ko safe hint nahi mila. Apni best try karo!",
+    "sessionExpired": "Aapka session khatam ho gaya. Please dobara sign in karo.",
+    "reauthRequired": "Aapki safety ke liye, aage badhne ke liye dobara sign in karo."
+  },
+  "loading": {
+    "default": "Load ho raha hai…"
+  },
+  "learn": {
+    "setupTitle": "Aaj kya seekhna hai?",
+    "topic": "Topic",
+    "topicPlaceholder": "jaise Photosynthesis",
+    "interest": "Aapki interest (analogy ke liye)",
+    "interestPlaceholder": "jaise cricket, anime, cooking",
+    "style": "Analogy style",
+    "styles": {
+      "playByPlay": "Sports commentary",
+      "story": "Kahani",
+      "characterComparison": "Characters ki comparison",
+      "everyday": "Roz ki life"
+    },
+    "age": "Aapki age",
+    "start": "Lesson shuru karo",
+    "writing": "Aapka lesson likh rahe hain… facts check ho rahe hain…",
+    "grading": "Aapka explanation check ho raha hai…",
+    "progress": "Card {{n}} / {{total}}",
+    "difficulty": "Difficulty {{d}}/100",
+    "verified": "Verified",
+    "verifiedWhy": "Doosre AI ne check kiya: accuracy {{accuracy}}, relevance {{relevance}}",
+    "cards": {
+      "analogy": "Analogy",
+      "explanation": "Asal mein yeh kya hai",
+      "limits": "Analogy kahan kaam nahi karti",
+      "example": "Solved example",
+      "flashcards": "Flashcards"
+    },
+    "back": "Peeche",
+    "next": "Aage",
+    "takeTest": "Test do",
+    "testLabel": "Khud samjhao · attempt {{attempt}}",
+    "answerPlaceholder": "Apne shabdon mein samjhao, jaise dost ko padha rahe ho…",
+    "submit": "Submit karo",
+    "passTitle": "Samajh gaye aap!",
+    "failTitle": "Bas thoda aur",
+    "weakAreas": "Yeh fix karte hain",
+    "reteach": "Weak part dobara dekho",
+    "nextTopic": "Kuch naya seekho",
+    "mcqTitle": "Quick check",
+    "breakdown": "Khud samjhana {{explain}} · MCQ {{mcq}} · pass marks {{pass}}",
+    "misconception": "Is choice se lagta hai: {{m}}",
+    "readAloud": "Padh kar sunao",
+    "useMic": "Bol kar jawab do",
+    "stopMic": "Roko",
+    "micHint": "Submit karne se pehle text edit kar sakte ho."
+  },
+  "nav": {
+    "learn": "Seekho",
+    "mindmap": "Mind map",
+    "dashboard": "Progress",
+    "home": "Home",
+    "label": "Main",
+    "back": "Peeche"
+  },
+  "mindmap": {
+    "title": "Aapka mind map",
+    "empty": "Kisi lesson ka test poora karo, aapke concepts yahan dikhenge.",
+    "startLearning": "Seekhna shuru karo",
+    "due_one": "{{count}} concept revise karne ka time hai",
+    "due_other": "{{count}} concepts revise karne ka time hai",
+    "fresh": "{{days}} din pehle revise kiya",
+    "why": "Blink ho raha hai: last revision {{days}} din pehle ({{due}} din baad yaad dilate hain). Revise karne ke liye tap karo.",
+    "worldTitle": "Aapka world map",
+    "goal": "Goal: {{goal}}",
+    "conquered": "{{pct}}% jeeta",
+    "legend": "Flag = jeeta · villain = weak link · blink = villain wapas aaya (revise karo!)",
+    "held": "Kabze mein · {{score}}",
+    "weakHeld": "Villain ke kabze mein",
+    "returning_one": "{{days}} din baad wapas",
+    "returning_other": "{{days}} din baad wapas"
+  },
+  "dashboard": {
+    "title": "Aapki progress",
+    "concepts": "Concepts",
+    "mastered": "Seekh liye",
+    "avgScore": "Average score",
+    "attempts": "Attempts",
+    "due": "Revise karne hain",
+    "weak": "Inpe kaam karo"
+  },
+  "account": {
+    "signIn": "Google se sign in karo",
+    "signOut": "Sign out",
+    "notEnabled": "Sign in abhi on nahi hai. Aap seekhte raho; progress isi device par rahegi.",
+    "cancelled": "Sign in cancel ho gaya.",
+    "why": "Sign in karo taaki aapki profile, progress aur mind map account mein save rahe.",
+    "popupBlocked": "Sign-in popup block ho gaya. Popups allow karke dobara try karo.",
+    "failed": "Sign in nahi hua. Please dobara try karo.",
+    "unauthorizedDomain": "Is address se abhi sign in allowed nahi hai. Ek minute baad try karo.",
+    "menu": "Account menu",
+    "switchRole": "Role badlo (student / parent)"
+  },
+  "consent": {
+    "title": "Shuru karne se pehle",
+    "notice": "Metafor lessons ko aapke hisaab se banane ke liye aapka age group, topics, answers aur scores save karta hai. Lessons aur grading Google Gemini banata hai; voice aapke browser se chalti hai. Koi ads nahi, data becha nahi jaata. Aap kabhi bhi consent wapas lekar data delete kar sakte ho.",
+    "birthYear": "Janam ka saal",
+    "core": "Zaroori: learning data (profile, answers, scores, mind map).",
+    "purposes": {
+      "voice": "Voice: mujhe bol kar jawab dene do",
+      "aggregates": "Anonymous totals se Metafor ko better banane mein help karo",
+      "reminders": "Revision ka time hone par yaad dilao"
+    },
+    "agree": "Main agree karta/karti hoon",
+    "decline": "Abhi nahi",
+    "guardian": "Aapki age 18 se kam hai, isliye parent ya guardian ki consent chahiye. Yeh feature jald aa raha hai — tab tak bina sign in ke seekhte raho."
+  },
+  "profile": {
+    "title": "Apna player banao",
+    "name": "Aapka naam",
+    "goal": "Aapka goal",
+    "goals": {
+      "exam": "Exam prep",
+      "school": "School",
+      "curiosity": "Curiosity",
+      "career": "Career"
+    },
+    "interests": "3 tak interests chuno (analogies ke liye)",
+    "interestNames": {
+      "cricket": "Cricket",
+      "football": "Football",
+      "anime": "Anime",
+      "movies": "Movies",
+      "cooking": "Cooking",
+      "gaming": "Gaming",
+      "music": "Music",
+      "nature": "Nature"
+    },
+    "customInterest": "Apna add karo, jaise One Piece",
+    "add": "Add",
+    "style": "Analogy style",
+    "save": "Chalo shuru karein!"
+  },
+  "topic": {
+    "planning": "Topic check ho raha hai aur plan ban raha hai…",
+    "scope": "Scope",
+    "scopes": {
+      "single": "Ek topic",
+      "whole": "Poora chapter"
+    },
+    "build": "Mera plan banao"
+  },
+  "session": {
+    "progress": "Concept {{n}} / {{total}}",
+    "planIntro": "Is topic ka aapka raasta. Pehle basics.",
+    "looksGood": "Sahi hai!",
+    "rateTitle": "Aap inhe kitna jaante ho?",
+    "ratingLabels": {
+      "1": "Bilkul naya",
+      "2": "Suna hai",
+      "3": "Thoda-bahut",
+      "4": "Kaafi achha",
+      "5": "Achhe se jaanta/jaanti hoon"
+    },
+    "weaknesses": "Kisme hamesha confusion hota hai? (optional)",
+    "weaknessesHint": "jaise action aur reaction mein confusion",
+    "startLesson": "Lesson 1 shuru karo",
+    "reteach": "Dobara seekho",
+    "lesson": "Lesson",
+    "test": "Test",
+    "tapToFlip": "Palatne ke liye tap karo",
+    "question": "Sawaal {{n}} / {{total}}",
+    "stars_one": "{{count}} star",
+    "stars_other": "{{count}} stars",
+    "yourWords": "Aapke shabd: “{{q}}”",
+    "prereq": "Gap yahan se hai: {{p}}. Pehle ise dekhenge.",
+    "routes": {
+      "nextConcept": "Agla concept",
+      "topicComplete": "Topic finish karo",
+      "reteach": "Weak part dobara dekho",
+      "continueFlagged": "Aage badho (revisit ke liye mark)"
+    },
+    "completeTitle": "Topic complete!",
+    "conceptStats": "Mastery {{mastery}} · attempts {{attempts}}",
+    "flagged": "Revisit",
+    "askWizard": "Wizard se hint maango"
+  },
+  "game": {
+    "welcome": "Welcome, hero! Main aapka wizard hoon. Sign in karo aur quest shuru!",
+    "consent": "Journey se pehle ek promise: aapka data hamare paas safe hai.",
+    "profile": "Apne baare mein batao, taaki main sahi spells (analogies) chun sakoon!",
+    "home": "Naye quest ke liye ready, {{name}}?",
+    "homeDue_one": "{{count}} purana dushman wapas aa gaya! Mind map par revise karo.",
+    "homeDue_other": "{{count}} purane dushman wapas aa gaye! Mind map par revise karo.",
+    "topic": "Topic batao, main aapka map banata hoon.",
+    "topicRejected": "Yeh raasta band hai. Inme se koi try karo!",
+    "writing": "Aapka lesson ban raha hai, har fact check ho raha hai…",
+    "thinking": "Ek second, hero…",
+    "oops": "Spell ulta pad gaya! Dobara try karo.",
+    "plan_one": "Aapke map mein {{count}} level hai. Chalo!",
+    "plan_other": "Aapke map mein {{count}} levels hain. Chalo!",
+    "rating": "Sach batao: har level par aap kitne strong ho?",
+    "lesson": "Dhyan se suno: {{title}}.",
+    "reteach": "Yeh weak links abhi bhi chhupe hain. Main phir se samjhata hoon!",
+    "battleExplain": "Apne shabdon mein mujhe samjhao!",
+    "battleMcq": "Sahi jawab do aur challengers ko giraao!",
+    "victory": "Jeet gaye! Saare challengers haar gaye.",
+    "defeat": "Weak links ne palatwaar kiya! Main weak part dobara padhata hoon.",
+    "flagged": "Tough dushman! Inhe mark karke baad mein wapas aayenge.",
+    "complete": "Quest complete! Har level clear.",
+    "role": "Aap hero ho ya hero ke guardian?",
+    "guardian": "Quest se pehle guardian ka blessing chahiye!",
+    "parentLink": "Welcome, guardian! Apne chhote hero ko approve karo.",
+    "parentHome": "Dekho aapke heroes kaisa kar rahe hain.",
+    "parentalControl": "Ise apne guardian ke saath share karo.",
+    "preferences": "Apne spells kabhi bhi badlo.",
+    "hintThinking": "Hmm, ek hint sochta hoon…",
+    "mapEmpty": "Aapki duniya abhi unexplored hai. Quest shuru karo!",
+    "mapConquered": "Aapne apni duniya ka {{pct}}% jeet liya!"
+  },
+  "splash": {
+    "loading": "Aapka adventure load ho raha hai…"
+  },
+  "role": {
+    "title": "Kaun khel raha hai?",
+    "student": "Main student hoon",
+    "studentHint": "Wizard ke saath topics ko quest ki tarah seekho",
+    "parent": "Main parent hoon",
+    "parentHint": "Bachche ko approve karo aur progress dekho",
+    "last": "Pichhli baar aapne chuna: {{role}}"
+  },
+  "menu": {
+    "label": "Main menu",
+    "newTopic": "NAYA TOPIC",
+    "mindMap": "MIND MAP",
+    "preferences": "PREFERENCES",
+    "parental": "PARENTAL CONTROL"
+  },
+  "parent": {
+    "qrAlt": "Parent ke scan karne ke liye QR code",
+    "expires": "{{date}} tak valid",
+    "pendingTitle": "Parent se unlock karwao",
+    "pendingBody": "Aapki age 18 se kam hai, isliye parent ya guardian ka approval chahiye. Unhe apne phone se yeh QR scan karke parent ke roop mein sign in karne ko kaho.",
+    "pendingWaiting": "Unke approve karte hi yeh screen apne aap khul jayegi.",
+    "linkTitle": "Apne bachche ko approve karo",
+    "linkNotice": "Aapke bachche ka learning data (profile, answers, scores, mind map) lessons personalise karne ke liye use hoga. Aap unki progress aur activity dekhoge. Koi ads nahi, data becha nahi jaata; kabhi bhi withdraw kar sakte ho.",
+    "approve": "Main parent hoon — approve",
+    "linkedTitle": "Ho gaya!",
+    "linkedBody": "Aapka bachcha ab seekhna shuru kar sakta hai. Unki progress aapke dashboard par dikhegi.",
+    "openDashboard": "Mera dashboard kholo",
+    "studentCannotLink": "Yeh link parent ke account se kholna hai. Sign out karke parent ke roop mein sign in karo.",
+    "dashboardTitle": "Aapke bachche",
+    "noChildren": "Abhi koi bachcha linked nahi. Bachche se Parental Control kholkar QR dikhane ko kaho.",
+    "child": "Aapka bachcha",
+    "goal": "Goal: {{goal}}",
+    "quests": "Quests",
+    "activity": "Activity log",
+    "noActivity": "Abhi koi test nahi diya.",
+    "passed": "pass",
+    "notYet": "abhi nahi",
+    "hints_one": "{{count}} wizard hint",
+    "hints_other": "{{count}} wizard hints",
+    "weak": "Weak links: {{list}}",
+    "statusLinked": "Parent linked hain aur aapki progress dekh sakte hain.",
+    "statusNotLinked": "Abhi koi parent linked nahi.",
+    "shareBody": "Yeh QR parent ko dikhao. Woh scan karke parent ke roop mein sign in karenge aur aapke quests dekh payenge.",
+    "whatParentsSee": "Parents dekhte hain: topics, scores, weak links, wizard hints aur dates. Woh aapke answers nahi badal sakte."
+  },
+  "team": {
+    "createdBy": "Team {{team}} ne banaya",
+    "createdByShort": "Created by"
+  }
+}

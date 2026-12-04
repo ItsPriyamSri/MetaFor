@@ -1,0 +1,10 @@
+rules_version = '2';
+
+// Default deny. Uploads open in Phase 7 (owner-only, type and size limits, PRD §7.5).
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
